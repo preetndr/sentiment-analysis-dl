@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+nltk
+tensorflow
+keras-tuner
+transformers
+matplotlib
+seaborn
+tabulate
+kagglehub
+streamlit
+tensorboard
